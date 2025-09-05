@@ -1,0 +1,121 @@
+.bubble-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: relative;
+}
+
+.bubble {
+  position: relative;
+  width: 250px; /* Increased size */
+  height: 250px; /* Increased size */
+  margin: 20px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  background-color: #f0f0f0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
+}
+
+
+.bubble:hover {
+  transform: scale(1.1);
+}
+
+.bubble-image {
+  max-width: 100%; /* Ensures image doesn't exceed bubble size */
+  max-height: 100%; /* Ensures image doesn't exceed bubble size */
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* Remove the bubble-text class as it's not needed anymore */
+/* Add these styles to LandingPage.css */
+
+.intro-section {
+  background: url(https://mir-s3-cdn-cf.behance.net/project_modules/disp/ff986328573043.55c76ee2e38ca.gif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  padding: 100px; /* Increased padding to move the intro content down */
+  margin-bottom: 50px; /* More margin to create space before the bubbles */
+   /* Light peach background for a friendly look */
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  animation: pulse 2s infinite; /* Add a subtle animation to grab attention */
+}
+
+.intro-section h2 {
+  color:greenyellow;
+  background:url();
+  background-repeat: no-repeat;
+  background-size: cover; 
+  display: inline;/* Bright and playful orange color */
+  font-family:cursive;
+}
+.intro-section p {
+  color:url(https://img.lovepik.com/background/20211021/small/lovepik-black-gradient-fluid-background-image_401686241.jpg);
+  line-height: 1.8;
+  font-size: 1.2em;
+}
+
+.intro-section .highlight {
+  color: #30ba37; /* Pink highlights to emphasize key words */
+  font-weight: bold;
+}
+
+.start-button {
+  background-color: #4caf50; /* Bright green for an inviting button */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1.2em;
+  cursor: pointer;
+  margin-top: 20px;
+  border-radius: 10px;
+  transition: background-color 0.3s;
+}
+
+.start-button:hover {
+  background-color: #388e3c; /* Darker green on hover */
+  box-shadow: 0 0 25px #388e3c, 0 0 50px #30ba37;
+}
+
+/* Subtle pulsing animation for the intro section */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+.chatbot-button-container {
+  position: fixed;
+  bottom: 20px; /* Adjust the distance from the bottom */
+  right: 20px;  /* Adjust the distance from the right */
+  z-index: 1000; /* Ensure it stays on top of other content */
+}
+
+.chatbot-button {
+  background-color: #ffcc00;
+  border: none;
+  padding: 15px 25px;
+  font-size: 18px;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.chatbot-button:hover {
+  background-color: #ffa500;
+  transform: scale(1.1);
+}
+.content {
+  margin-top: 70px; /* Adjust based on the height of your fixed navbar */
+}

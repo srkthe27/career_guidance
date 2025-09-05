@@ -1,0 +1,10 @@
+djongo
+mongoengine
+pymongo==3.12.3
+djangorestframework
+django-cors-headers
+torch
+pytz
+transformers
+accelerate
+bitsandbytes
